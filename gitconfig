@@ -47,8 +47,8 @@
 [branch "master"]
   mergeoptions = --no-edit
 [user]
-	email = arthur.dhuy@ubisoft.com
-	name = arthur dhuy
+	email = a.dhuy@orange.fr
+	name = Arthur Dhuy
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
