@@ -48,7 +48,7 @@
   mergeoptions = --no-edit
 [user]
 	email = a.dhuy@orange.fr
-	name = Arthur D'HUY
+	name = Arthur DHUY
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
