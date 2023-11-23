@@ -11,7 +11,7 @@
 
 [core]
   pager = less -FRSX
-	editor = '/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl' -n -w
+	editor = subl -n -w  >/dev/null 2>&1
 
 [alias]
   co = checkout
@@ -47,7 +47,7 @@
 [branch "master"]
   mergeoptions = --no-edit
 [user]
-	email = a.dhuy@orange.fr
+	email = arthur.dhuy@ubisoft.com
 	name = Arthur Dhuy
 [filter "lfs"]
 	clean = git-lfs clean -- %f
