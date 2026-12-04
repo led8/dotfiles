@@ -5,3 +5,42 @@ alias speedtest="wget -O /dev/null http://speedtest.wdc01.softlayer.com/download
 
 # Quickly serve the current directory as HTTP
 alias serve='ruby -run -e httpd . -p 8000'  # Or python -m SimpleHTTPServer :)
+alias sshll='ssh cloud-user@10.9.92.111'
+alias sshwsk1='ssh 10.81.76.187'
+alias ll='cd && cd /Users/adhuy/code/led8/legallab/ubisoft-legallab-v2'
+alias ai='cd && cd /Users/adhuy/code/led8/ai'
+alias explo='cd && cd /Users/adhuy/code/led8/ai/exploration'
+alias foundry='cd && cd /Users/adhuy/code/led8/ai/foundry'
+alias infra='cd && cd /Users/adhuy/code/led8/ai/foundry/infra'
+alias mcps='cd && cd /Users/adhuy/code/led8/ai/foundry/MCPs'
+alias vaas='cd && cd /Users/adhuy/code/led8/ai/foundry/vaas'
+alias spark='cd && cd /Users/adhuy/code/led8/ai/spark'
+alias pipo='cd && cd .pi'
+alias perso='cd && cd /Users/adhuy/code/led8/personal/'
+alias gaa='git add . && git status'
+alias gcm='git commit -m'
+alias gpo='git push origin'
+alias gph='git push heroku'
+alias gplo='git pull origin'
+alias gpi='cd && cd .pi && gaa && gcm "*" && gpo'
+alias gckm='git checkout main'
+# pi profiles: dev (default agent dir) vs life (personal assistant)
+alias pidev='pi'
+alias piecco='PI_CODING_AGENT_DIR="$HOME/.pi/ecco" pi'
+alias pigiacomo='PI_CODING_AGENT_DIR="$HOME/.pi/giacomo" pi'
+alias picyclo='PI_CODING_AGENT_DIR="$HOME/.pi/cyclo" pi'
+alias pitodo='PI_CODING_AGENT_DIR="$HOME/.pi/todo" pi'
+alias piyolo='PI_CODING_AGENT_DIR="$HOME/.pi/yolo" pi'
+alias piprocione='PI_CODING_AGENT_DIR="$HOME/.pi/procione" pi'
+alias cpext='cd /Users/adhuy/code/led8/ai/foundry/vaas/vaas-ops/vaas-extensions \
+    && rm -rf ~/.pi/agent/extensions/vaas-rome \
+    && cp -r extensions/vaas-rome ~/.pi/agent/extensions/vaas-rome \
+    && rm -rf ~/.pi/agent/CLIs/vaas-rome \
+    && cp -r CLIs/vaas-rome ~/.pi/agent/CLIs/vaas-rome \
+    && rm -rf ~/.pi/agent/CLIs/vaas-rome/.venv \
+    && cd ~/.pi/agent/CLIs/vaas-rome \
+    && uv venv .venv \
+    && VIRTUAL_ENV=$PWD/.venv uv pip install --python $PWD/.venv/bin/python -e . \
+    && pipo \
+    && ~/.pi/agent/CLIs/vaas-rome/.venv/bin/vaas-rome --version \
+    && vaas-rome doctor'
